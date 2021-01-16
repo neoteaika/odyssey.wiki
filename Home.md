@@ -1,3 +1,5 @@
 Welcome to the Odyssey wiki!
 
 On the sidebar, you can find pages with compositional and technical details on music from Halo: Combat Evolved, including their known appearances, a brief overview of the track, details such as the key, tempo and known synth patches used, and any other additional notes.
+
+A large portion of the knowledge base regarding synthesizer/instrumentation information has been provided by the Halo community, and [and documented into a collaborated spreadsheet](https://docs.google.com/spreadsheets/d/1D6ul0wsqq1oeqqOqqfx_9V4o7TxN6HvXB8RyHmNHPs4/edit?ts=5e8800a4#gid=0) that is still being actively updated with new finds for instrumentation (focused on synthesized instrumentation). The main discussion/progress/contribution community for Odyssey is in the [Halo CE Reclaimers](https://discord.reclaimers.net) discord.
