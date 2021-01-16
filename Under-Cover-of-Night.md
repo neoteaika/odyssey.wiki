@@ -2,7 +2,7 @@ Under Cover Of Night, also known as _"night_trvl" & "night_trvl_lite"_ in the ga
 
 ### Compositional Notes
 
-The composition was started by Martin O'Donnell in 2001. The vocals are sung by Marty, and recorded by him late at night in the Bungie studio, according to Marty's Halo CE Inception video.
+The composition was started by Martin O'Donnell in 2001 and expanded by Michael Salvatori. The vocals are sung by Marty, and recorded by him late at night in the Bungie studio, according to Marty's Halo CE Inception video.
 
 It is 90 BPM, and in the key of C Minor.
 
