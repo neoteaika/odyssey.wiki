@@ -3,6 +3,7 @@ Drumrun, also known as _"perc"_ in the game files is a fast paced percussion tra
 It is 103.997 BPM, and in the key of E.
 
 The original permutations of perc are:
+
 _in, lp1, lp2, lp3, lp4, lp5, out_
 
 Below is the confirmed use of instruments and their corresponding patches:
