@@ -14,5 +14,7 @@ _in, lp1, lp2, lp3, lp4, lp5, lp6, out_
 Below is the confirmed use of instruments and their corresponding patches:
 * Kurzweil K2500X
   * Ripper Bass
+* Roland JD-990
+  * Lovely Vox
 * Roland XV-5080
   * Darkshine
