@@ -6,7 +6,7 @@ It is 111 BPM, and in the key of E Minor Dorian.
 
 ### Technical Notes
 
-The original permutations of magic are:
+The original permutations of are:
 
 _in, lp1, lp2, lp3, out_
 
