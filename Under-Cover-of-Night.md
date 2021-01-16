@@ -16,3 +16,6 @@ Below is the confirmed use of instruments and their corresponding patches:
   * Warm Bass
 * Roland XV-5080
   * Beauty Vox
+
+Below is the confirmed use of effects:
+*  SuperTap 6
