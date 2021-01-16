@@ -8,6 +8,7 @@ It is 61 BPM, and in the key of C Minor Dorian.
 The original permutations are:
 
 (weird) _in, lp1, lp2, lp3_
+
 (weird_lite) _in, lp1, lp2, lp3_
 
 Below is the confirmed use of instruments and their corresponding patches:
