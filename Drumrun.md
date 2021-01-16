@@ -6,7 +6,7 @@ It is 103.997 BPM, and in the key of E. (Inferred from the pitches of the timpan
 
 ### Technical Notes
 
-The original permutations of perc are:
+The original permutations are:
 
 _in, lp1, lp2, lp3, lp4, lp5, out_
 
