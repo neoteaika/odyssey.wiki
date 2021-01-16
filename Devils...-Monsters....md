@@ -1,4 +1,4 @@
-Devils... Monsters..., also known as _"nightmare"_ and _"nightmare_perc"_ in the game files is a tense horror percussion track that appears through all levels in Halo: Combat Evolved that feature the Flood in non-Covenant environments. (_343 Guilty Spark, The Library, Two Betrayals, The Maw_)
+Devils... Monsters..., also known as _"nightmare"_ and _"nightmare_perc"_ in the game files is a tense horror action track that appears during several Flood encounters in _343 Guilty Spark, The Library, Two Betrayals, & The Maw_)
 
 ### Compositional Notes
 
