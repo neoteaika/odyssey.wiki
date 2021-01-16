@@ -8,4 +8,4 @@ _--_
 
 Below is the confirmed use of instruments and their corresponding patches:
 * Roland XV-5080
-  * Symphonique (Brass Horn/Strings combination)
+  * Symphonique
