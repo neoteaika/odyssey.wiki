@@ -10,4 +10,4 @@ It is 90 BPM, and in the key of D Minor.
 
 The original permutations are:
 
-(rr1) _in, lp1, lp2, lp3, out, lp3alt, lp4alt, lp5alt, outall_
+_in, lp1, lp2, lp3, out, lp3alt, lp4alt, lp5alt, outall_
