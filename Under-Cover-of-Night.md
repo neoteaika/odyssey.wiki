@@ -2,6 +2,8 @@ Under Cover Of Night, also known as _"night_trvl" & "night_trvl_lite"_ in the ga
 
 The composition was started by Martin O'Donnell in 2001.
 
+The vocals were sung and recorded by Marty late at night in the Bungie studio.
+
 It is 90 BPM, and in the key of C Minor.
 
 The original permutations of night_trvl are:
