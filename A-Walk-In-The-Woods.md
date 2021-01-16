@@ -7,9 +7,9 @@ It is 65 BPM, and in the key of D.
 
 ### Technical Notes
 
-The original permutations of mor1 are:
+The original permutations are:
 
-_in, lp1, lp2, lp3, lp4, lp5, lp6, out_
+(mor1) _in, lp1, lp2, lp3, lp4, lp5, lp6, out_
 
 Below is the confirmed use of instruments and their corresponding patches:
 * Kurzweil K2500X
