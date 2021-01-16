@@ -1,4 +1,4 @@
-Under Cover Of Night, also known as _"night_trvl" & "night_trvl_lite"_ in the game files is a spacious synth action track that plays during a sniper trigger on _Truth & Reconciliation_ and the _"Final Run"_ concluding outdoor environment of _Two Betrayals._
+Under Cover Of Night, also known as _"night_trvl" & "night_trvl_lite"_ in the game files is a mood groove synth track that plays during a sniper trigger on _Truth & Reconciliation_ and the _"Final Run"_ concluding outdoor environment of _Two Betrayals._
 
 The composition was started by Martin O'Donnell in 2001.
 
