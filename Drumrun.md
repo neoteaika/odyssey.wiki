@@ -2,7 +2,7 @@ Drumrun, also known as _"perc"_ in the game files is a fast paced percussion tra
 
 ### Compositional Notes
 
-It is 103.997 BPM, and in the key of E.
+It is 103.997 BPM, and in the key of E. (Inferred from the pitches of the timpani and tom sequences)
 
 ### Technical Notes
 
