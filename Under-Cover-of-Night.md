@@ -1,4 +1,4 @@
-Under Cover Of Night, also known as _"night_trvl" & "night_trvl_lite"_ in the game files is a spacious synth action track that plays during a sniper trigger on _Truth & Reconciliation_ and the _"Final Run"_/ending chapter trigger of _Two Betrayals._
+Under Cover Of Night, also known as _"night_trvl" & "night_trvl_lite"_ in the game files is a spacious synth action track that plays during a sniper trigger on _Truth & Reconciliation_ and the _"Final Run"_ concluding outdoor environment of _Two Betrayals._
 
 It is 90 BPM, and in the key of C Minor.
 
