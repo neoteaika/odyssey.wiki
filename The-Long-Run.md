@@ -8,7 +8,9 @@ It is 81 BPM, and in the key of D Minor (based on the tuned bell percussion).
 The original permutations are:
 
 (rhythm2) _in, lp1, lp2, lp3, lp4, out_
+
 (rhythm2a) _in, lp1, lp2, lp3, lp4, lp5, lp6, lp7, lp8. out_
+
 (rhythm2b) _altlp1, altlp2, altlp3, altlp4, altout_
 
 Below is the confirmed use of instruments and their corresponding patches:
