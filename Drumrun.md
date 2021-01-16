@@ -1,6 +1,10 @@
 Drumrun, also known as _"perc"_ in the game files is a fast paced percussion track that plays in _The Maw_, from door/zone triggers, and the beginning of the warthog run.
 
+### Compositional Notes
+
 It is 103.997 BPM, and in the key of E.
+
+### Technical Notes
 
 The original permutations of perc are:
 
