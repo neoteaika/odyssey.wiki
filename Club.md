@@ -1,4 +1,4 @@
-Club, also known as "_drmnbss_" in the game files for CEA is a fast paced synth sketch that has only appeared outside of games, in the Bungie.net outtake collection and as a bonus track in the Combat Evolved Anniversary soundtrack. It also appears (though unused) in the game files for Halo: Combat Evolved Anniversary (2011) as "_drmnbss_".
+Club, also known as "_drmnbss_" in the game files for CEA is a fast paced synth sketch that has only appeared outside of games, in the Bungie.net outtake collection and as a bonus track in the Combat Evolved Anniversary soundtrack. It also appears (though unused) in the game files for Halo: Combat Evolved Anniversary (2011) but is not present in any known beta or retail files for the original game.
 
 ### Compositional Notes
 
