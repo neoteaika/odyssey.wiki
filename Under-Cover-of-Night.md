@@ -22,4 +22,4 @@ Below is the confirmed use of instruments and their corresponding patches:
   * Beauty Vox
 
 Below is the confirmed use of effects:
-*  SuperTap 6
+*  Waves Audio SuperTap 6
