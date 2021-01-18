@@ -1,1 +1,0 @@
-[E-MU Systems Proteus 2000](https://github.com/neonspider/odyssey/wiki/E-MU-Systems-Proteus-2000)
