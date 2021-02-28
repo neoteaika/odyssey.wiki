@@ -1,4 +1,4 @@
-The E-MU Proteus 2000 is a rackmount synthesizer from 1999 that is based around an expandable chassis with up to four ROM units, each containing different waveforms and instrument presets.
+The E-MU Proteus 2000 is a rackmount ROM digital synthesizer from 1999 that is based around an expandable chassis with up to four ROM units, each containing different waveforms and instrument presets.
 
 The three ROMs known to have been present in Halo music are the COMPOSER ROM (included with a factory standard Proteus 2000), ORCHESTRAL I ROM (included alongside ORCHESTRAL II in the Virtuoso 2000 model), and PROTOZOA ROM (a special ROM that contained all of the sounds of the original 1989/1990 series units, Proteus 1, 2 and 3, alongside a fourth bank of sounds that combined samples from the first three banks to make new sounds specific to the Proteus 2000's features).
 
