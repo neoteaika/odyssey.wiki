@@ -1,5 +1,7 @@
 The E-MU Procussion is a rackmount ROM drum machine from 1989. It shares the chassis and architecture with the Proteus series, and is similarly based off of a mix of all original and Emulator III generation samples.
 
-The Procussion feature no FX (but does contain a wealth of samples with reverb applied to them) but has a very complex layering and zone system that allows for extremely detailed percussion patches. Almost all of the sounds are fully percussion based with a mix of genres and types, from orchestral and ethnic, to rock, hip hop and experimental electronic sounds, though there are a handful of bass sounds onboard as well.
-
+The Procussion features no onboard FX DSP (but does contain a wealth of samples with reverb applied to them) but has a very complex layering and zone system that allows for extremely detailed percussion patches. Almost all of the sounds are fully percussion based with a mix of genres and types, from orchestral and ethnic, to rock, hip hop and experimental electronic sounds, though there are a handful of bass sounds onboard as well.
+a
 The Procussion has 32 voice polyphony, 16 channels (internal/MIDI) and three stereo pairs of +4dbu line outputs. Although the module was lightly featured in Myth II, it's use in Halo is signature and prominent. The Procussion is responsible for some of the most iconic drums of music based around the Halo motif, namely the patches "Mystic Land" (Halo theme percussion) and "Sarengeti" (Covenant Dance panning percussion).
+
+Some of the sounds used in Halo are past the 064 patch index but are still factory patches. The Procussion shipped with 065-100 filled with additional factory sounds in the user bank, these can be reclaimed by sending a factory patch SysEx to the unit. Replacing the battery or sounds will result in the user bank being cleared or unrecoverable, so a factory patch SysEx is recommended if tracking down Halo sounds.
